@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="6.0">
+    <servlet>
+        <servlet-name>savemovie</servlet-name>
+        <jsp-file>/savemovie.jsp</jsp-file>
+        <multipart-config>
+            <max-file-size>5000000</max-file-size>
+            <max-request-size>6000000</max-request-size>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>savemovie</servlet-name>
+        <url-pattern>/savemovie.jsp</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <cookie-config><http-only>true</http-only></cookie-config>
+    </session-config>
+    <welcome-file-list><welcome-file>index.jsp</welcome-file></welcome-file-list>
+    <error-page><location>/error.html</location></error-page>
+</web-app>
