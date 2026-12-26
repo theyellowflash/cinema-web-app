@@ -1,0 +1,244 @@
+html {
+    font-size: 16px;
+}
+a {
+    outline: none;
+}
+div.movies {
+    width: 25%;
+    display: inline-block;
+    margin: 3%;
+    position: relative;
+}
+
+div.movies img {
+    width: 100%;
+}
+
+section.container {
+    margin: 2rem auto 2rem auto;
+}
+
+div.movies div.overlay {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.43);
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    color: white;
+    padding: 1rem;
+    font-size: 20px;
+    display: none;
+    cursor: pointer;
+}
+
+div.movies div.overlay .content {
+    position: absolute;
+    top: 40%;
+}
+
+form.deepmovie {
+    outline: none;
+    margin: 0;
+}
+
+.realmovie img {
+    width: 30%;
+}
+
+.realmovie img, .aboutmovie {
+    display: inline-block;
+    vertical-align: top;
+    margin: 1rem;
+}
+
+.realmovie .aboutmovie {
+    width: 40%;
+}
+
+div.loginoverlay {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    z-index: 2;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.43);
+}
+
+.loginform {
+    margin: auto;
+    top: 10%;
+    width: 30%;
+    left: 35%;
+    position: fixed;
+    display: none;
+    z-index: 3;
+}
+
+a.nav-link.login {
+    cursor: pointer;
+}
+
+input.btn, textarea.btn {
+    text-transform: none;
+}
+
+.reallycool {
+    width: 25%;
+    margin: 4%;
+    display: inline-block;
+    vertical-align: text-top;
+}
+
+.card-title {
+    margin: 0;
+}
+
+textarea.btn {
+    overflow: hidden;
+    overflow-y: auto;
+    white-space: normal;
+}
+
+div.card-body.textarea {
+    padding: 0;
+}
+
+section.scontainer {
+    width: 80%;
+    margin: auto;
+}
+
+.form-group, .input-group {
+    margin: 0 !important;
+}
+
+.fileimage {
+    margin: 1rem;
+}
+
+.genrein {
+    width: 60%;
+
+}
+
+.genreinput {
+    margin: auto;
+    width: 60%;
+}
+.genrebody {
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+
+.genrein, .genrebtn {
+    display: inline-block;
+    margin: 1rem;
+}
+
+.genre {
+    margin: 1rem;
+    display: inline-block;
+}
+
+.genrecon {
+    width: 60%;
+    margin: auto;
+}
+
+.genrecon form {
+    margin: 0;
+    display: inline-block;
+}
+
+.testimg {
+    width: 30%;
+}
+
+.test {
+    width: 40%;
+}
+
+.test, .testimg {
+    display: inline-block;
+    margin: 0;
+}
+
+.card {
+
+}
+
+.deepmoviebox {
+    text-align: center;
+    margin: auto;
+}
+
+.deepmoviebox, .review {
+    vertical-align: top;
+    display: inline-block;
+    width: 45%;
+}
+
+.deepmoviebox img {
+    width: 100%;
+}
+
+.deepmovieimg {
+    width: 60%;
+    margin: auto;
+}
+
+.btn {
+    white-space: unset;
+    text-transform: unset;
+}
+
+.filterform {
+    display: inline-block;
+}
+
+.filtercard {
+    text-align: center;
+}
+
+.gencard {
+    margin: 1rem;
+}
+
+#ratings {
+    width: 100%;
+}
+
+#show {
+    margin: 1rem auto;
+    width: 100%;
+}
+
+.commented {
+    display: inline-block;
+    width: 30%;
+}
+
+a.movies {
+    width: 25%;
+    display: inline-block;
+    margin: 3%;
+    vertical-align: top;
+    color: inherit;
+}
+
+a.movies img {
+    width: 100%;
+}
+
+.reallycool label {
+    display: block;
+}
+
+.reallycool label.mr-2 {
+    display: inline-block;
+}
