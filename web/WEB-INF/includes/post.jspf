@@ -1,0 +1,7 @@
+<%-- For pages that change data: POST only, with the form's session token. --%>
+<%
+    if (!"POST".equals(request.getMethod()) || !csrf.equals(request.getParameter("csrf"))) {
+        response.sendError(403);
+        return;
+    }
+%>
